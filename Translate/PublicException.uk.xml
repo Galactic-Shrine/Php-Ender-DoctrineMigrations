@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Джерела міграції недійсні або непрочитані.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">Конфігурація історії міграції недійсна.</text>
+</translations>

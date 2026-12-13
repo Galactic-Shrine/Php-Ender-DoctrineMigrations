@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Migrationskällorna är ogiltiga eller oläsliga.",
+  "ender.doctrine.migration_metadata_invalid": "Migrationshistoriens konfiguration är ogiltig."
+}

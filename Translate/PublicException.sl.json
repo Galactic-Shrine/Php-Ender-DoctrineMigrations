@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Viri migracij so neveljavni ali neprebrani.",
+  "ender.doctrine.migration_metadata_invalid": "Konfiguracija selitvene zgodovine je neveljavna."
+}

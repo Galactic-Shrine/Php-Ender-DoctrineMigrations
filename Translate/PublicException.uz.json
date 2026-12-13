@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Migrasi kaydlar yetimlikdi ya da okunamazdi.",
+  "ender.doctrine.migration_metadata_invalid": "Migration history configuration is invalid."
+}

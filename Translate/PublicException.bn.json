@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "মাইগ্রেশন সোর্স বৈধ নয় অথবা পাঠযোগ্য নয়।",
+  "ender.doctrine.migration_metadata_invalid": "পূর্ববর্তী তথ্যের কনফিগারেশন বৈধ নয় ।"
+}

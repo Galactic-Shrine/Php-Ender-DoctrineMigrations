@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "माइग्रेशन स्रोत अमान्य या अपठनीय हैं।",
+  "ender.doctrine.migration_metadata_invalid": "माइग्रेशन इतिहास विन्यास अमान्य है।"
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Ma&#x27;aikatan kayan aiki ne mai kyau ko mai kyau.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">The Migration History configuration ne mai kyau.</text>
+</translations>

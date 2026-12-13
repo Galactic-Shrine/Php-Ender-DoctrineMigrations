@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Izvor migracija je nevažeći ili nečitan.",
+  "ender.doctrine.migration_metadata_invalid": "Konfiguracija povijesti migracija je nevažeća."
+}

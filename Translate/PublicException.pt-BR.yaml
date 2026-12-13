@@ -1,0 +1,2 @@
+ender.doctrine.migration_locations_invalid: "As fontes de migração são inválidas ou ilegíveis."
+ender.doctrine.migration_metadata_invalid: "A configuração do histórico de migração é inválida."

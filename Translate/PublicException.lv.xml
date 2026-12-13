@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Migrācijas avoti ir nederīgi vai nelasāmi.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">Migrācijas vēstures konfigurācija nav derīga.</text>
+</translations>

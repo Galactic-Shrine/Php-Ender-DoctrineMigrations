@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ta" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.migration_locations_invalid" xml:space="preserve"><source>The migration sources are invalid or unreadable.</source><target>நீங்கள் அரசாங்க பங்கேற்பு என்று கூறுகிறீர்கள் but literally it is regulation not partnership / participation.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_metadata_invalid" xml:space="preserve"><source>The migration history configuration is invalid.</source><target>ஆங்கிலத்தில் சொல்வதென்றால், the migration history configuration is invalid.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

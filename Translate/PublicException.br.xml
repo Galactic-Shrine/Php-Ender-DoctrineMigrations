@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Migrants e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e&#x27;u e</text>
+  <text key="ender.doctrine.migration_metadata_invalid">D&#x27;History Configuration is invalid.</text>
+</translations>

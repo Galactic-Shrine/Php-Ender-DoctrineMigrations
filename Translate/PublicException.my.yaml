@@ -1,0 +1,2 @@
+ender.doctrine.migration_locations_invalid: "အဆိုပါ Migration Source ကို invalid သို့မဟုတ် unreadable ဖြစ်ပါသည်။"
+ender.doctrine.migration_metadata_invalid: "အဆိုပါ Migration History ကို configuration ကို invalid ဖြစ်ပါသည်။"

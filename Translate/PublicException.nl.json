@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "De migratiebronnen zijn ongeldig of onleesbaar.",
+  "ender.doctrine.migration_metadata_invalid": "De migratiegeschiedenisconfiguratie is ongeldig."
+}

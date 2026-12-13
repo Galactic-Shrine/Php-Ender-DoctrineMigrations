@@ -1,0 +1,2 @@
+ender.doctrine.migration_locations_invalid: "Извори миграције су невалидни или непрочитани."
+ender.doctrine.migration_metadata_invalid: "Конфигурација историје миграције је неважећа."

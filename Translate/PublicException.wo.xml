@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Migrasi kayna&#x27;s nonfable or unreadable.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">Migration History Configuration is invalide.</text>
+</translations>

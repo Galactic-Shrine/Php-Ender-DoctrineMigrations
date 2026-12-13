@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">အဆိုပါ Migration Source ကို invalid သို့မဟုတ် unreadable ဖြစ်ပါသည်။</text>
+  <text key="ender.doctrine.migration_metadata_invalid">အဆိုပါ Migration History ကို configuration ကို invalid ဖြစ်ပါသည်။</text>
+</translations>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="am" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.migration_locations_invalid" xml:space="preserve"><source>The migration sources are invalid or unreadable.</source><target>የአውሮፕላኖች አግኝቷል ወይም አግኝቷል.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_metadata_invalid" xml:space="preserve"><source>The migration history configuration is invalid.</source><target>የአውሮፕላን ቪዲዮ ቪዲዮ ቪዲዮ ቪዲዮ ቪዲዮ ቪዲዮ ቪዲዮ ቪዲዮ ቪዲዮ ቪዲዮ ቪዲዮ ቪዲዮ</target></trans-unit>
+    </body>
+  </file>
+</xliff>

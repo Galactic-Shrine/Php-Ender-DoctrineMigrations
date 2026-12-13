@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Burimet e migracionit janë të pavlefshme ose të palexueshme.",
+  "ender.doctrine.migration_metadata_invalid": "Konfigurimi i historisë së migracionit është i pavlefshëm."
+}

@@ -1,0 +1,2 @@
+ender.doctrine.migration_locations_invalid: "Zdroje migrácie sú neplatné alebo nečitateľné."
+ender.doctrine.migration_metadata_invalid: "Konfigurácia histórie migrácie je neplatná."

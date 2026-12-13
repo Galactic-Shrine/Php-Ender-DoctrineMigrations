@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">The migration sources are invalid or unreadable. - N&#x27;ihi na ndị na-egosi ndị na-egosi ndị na-egosi ndị na-egosi ndị na-egosi ndị na-egosi.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">The migration history configuration bụ na-agba.</text>
+</translations>

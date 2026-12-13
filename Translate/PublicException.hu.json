@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "A migrációs források érvénytelenek vagy olvashatatlanok.",
+  "ender.doctrine.migration_metadata_invalid": "A migrációs előzmények konfigurációja érvénytelen."
+}

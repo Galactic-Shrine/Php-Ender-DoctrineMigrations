@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Migracijos šaltiniai yra neteisingi arba neįskaitomi.",
+  "ender.doctrine.migration_metadata_invalid": "Migracijos istorijos konfigūracija yra netinkama."
+}

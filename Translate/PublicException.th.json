@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "แหล่ง อพยพ นี้ ไม่ ได้ รับ การ แก้ไข หรือ ไม่ อาจ หา อ่าน ได้.",
+  "ender.doctrine.migration_metadata_invalid": "การปรับแต่งประวัติการย้ายถิ่นข้อมูลไม่ถูกต้อง"
+}

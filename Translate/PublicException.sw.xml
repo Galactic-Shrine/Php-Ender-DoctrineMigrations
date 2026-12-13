@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Vyanzo vya uhamiaji ni batili au havieleweki.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">Historia ya uhamiaji ni batili.</text>
+</translations>

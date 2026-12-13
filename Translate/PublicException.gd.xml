@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Tha mi a tha thu fìor mu dàimh, fìor mu dàimh, fìor mu dàimh, fìor mu dàimh.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">Tha mi a dèanamh na h-History of Migration.</text>
+</translations>

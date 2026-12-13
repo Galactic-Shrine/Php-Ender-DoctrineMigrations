@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="ig" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.migration_locations_invalid" xml:space="preserve"><source>The migration sources are invalid or unreadable.</source><target>The migration sources are invalid or unreadable. - N&#x27;ihi na ndị na-egosi ndị na-egosi ndị na-egosi ndị na-egosi ndị na-egosi ndị na-egosi.</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_metadata_invalid" xml:space="preserve"><source>The migration history configuration is invalid.</source><target>The migration history configuration bụ na-agba.</target></trans-unit>
+    </body>
+  </file>
+</xliff>

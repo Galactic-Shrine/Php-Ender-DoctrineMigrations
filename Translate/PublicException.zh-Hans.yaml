@@ -1,0 +1,2 @@
+ender.doctrine.migration_locations_invalid: "迁移源无效或无法读取。"
+ender.doctrine.migration_metadata_invalid: "迁移历史配置无效。"

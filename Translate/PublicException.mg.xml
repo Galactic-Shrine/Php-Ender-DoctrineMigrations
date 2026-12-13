@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Ny antontan-taratasy dia tsy misy na tsy voasoratra.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">Ny fananganana ny tantara ny fandefasana dia tsy azo atao.</text>
+</translations>

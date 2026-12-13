@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Las fonts d&#x27;immigracion son inexistentas o non legibles.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">La configuracion de l&#x27;història de la migracion es invalida.</text>
+</translations>

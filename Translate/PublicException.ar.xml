@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">ومصادر الهجرة باطلة أو غير قابلة للقراءة.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">إعدادات سجل الترحيل غير صالحة.</text>
+</translations>

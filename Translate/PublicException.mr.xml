@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">या प्रवाशाला अज्ञात किंवा अज्ञात आहे.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">प्रवास इतिहास परिस्थिती अयोग्य आहे.</text>
+</translations>

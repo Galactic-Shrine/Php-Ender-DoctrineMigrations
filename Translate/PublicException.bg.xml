@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Източниците на миграция са невалидни или нечетливи.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">Конфигурацията на миграционната история е невалидна.</text>
+</translations>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Les fontes de migración son inactives o incapaces de leer.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">La configuración de la hestoria de la migración ye invalida.</text>
+</translations>

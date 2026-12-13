@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">移出來源不合法或無法讀取。</text>
+  <text key="ender.doctrine.migration_metadata_invalid">移入歷史設定不合法。</text>
+</translations>

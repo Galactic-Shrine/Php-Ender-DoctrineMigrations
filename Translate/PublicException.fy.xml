@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">De oaren fan migraasje binne feroar of unleachable.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">De migrasje-history konfiguraasje is invalid.</text>
+</translations>

@@ -1,0 +1,2 @@
+ender.doctrine.migration_locations_invalid: "Muuttolähteet ovat virheellisiä tai lukukelvottomia."
+ender.doctrine.migration_metadata_invalid: "Muuttohistorian konfiguraatio on virheellinen."

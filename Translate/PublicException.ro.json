@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Sursele de migrare nu sunt valide sau nu pot fi citite.",
+  "ender.doctrine.migration_metadata_invalid": "Configuraţia istoriei migraţiei este invalidă."
+}

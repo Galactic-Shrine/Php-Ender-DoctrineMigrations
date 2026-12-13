@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Göç kaynakları geçersiz ya da açıklanamaz.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">Göç tarihi yapılandırması geçersizdir.</text>
+</translations>

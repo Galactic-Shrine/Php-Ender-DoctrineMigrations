@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">Nguồn di trú không hợp lệ hoặc không thể đọc được.</text>
+  <text key="ender.doctrine.migration_metadata_invalid">Cấu hình lịch sử di cư không hợp lệ.</text>
+</translations>

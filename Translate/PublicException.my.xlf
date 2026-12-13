@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.2" xmlns="urn:oasis:names:tc:xliff:document:1.2">
+  <file source-language="en" target-language="my" datatype="plaintext" original="PublicException">
+    <body>
+      <trans-unit id="ender.doctrine.migration_locations_invalid" xml:space="preserve"><source>The migration sources are invalid or unreadable.</source><target>အဆိုပါ Migration Source ကို invalid သို့မဟုတ် unreadable ဖြစ်ပါသည်။</target></trans-unit>
+      <trans-unit id="ender.doctrine.migration_metadata_invalid" xml:space="preserve"><source>The migration history configuration is invalid.</source><target>အဆိုပါ Migration History ကို configuration ကို invalid ဖြစ်ပါသည်။</target></trans-unit>
+    </body>
+  </file>
+</xliff>

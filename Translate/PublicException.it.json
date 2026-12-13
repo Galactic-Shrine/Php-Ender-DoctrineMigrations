@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Le fonti di migrazione sono non valide o illeggibili.",
+  "ender.doctrine.migration_metadata_invalid": "La configurazione della cronologia delle migrazioni non è valida."
+}

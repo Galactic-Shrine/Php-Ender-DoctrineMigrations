@@ -1,0 +1,2 @@
+ender.doctrine.migration_locations_invalid: "Die Migrationsquellen sind ungültig oder nicht lesbar."
+ender.doctrine.migration_metadata_invalid: "Die Konfiguration des Migrationsverlaufs ist ungültig."

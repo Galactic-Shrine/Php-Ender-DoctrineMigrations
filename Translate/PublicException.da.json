@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Migrationskilderne er ugyldige eller ulæselige.",
+  "ender.doctrine.migration_metadata_invalid": "Migrationshistoriekonfigurationen er ugyldig."
+}

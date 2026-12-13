@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Les sources des migrations sont invalides ou illisibles.",
+  "ender.doctrine.migration_metadata_invalid": "La configuration de l’historique des migrations est invalide."
+}

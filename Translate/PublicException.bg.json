@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Източниците на миграция са невалидни или нечетливи.",
+  "ender.doctrine.migration_metadata_invalid": "Конфигурацията на миграционната история е невалидна."
+}

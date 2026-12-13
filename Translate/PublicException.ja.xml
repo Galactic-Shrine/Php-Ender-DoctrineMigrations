@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<translations xml:space="preserve">
+  <text key="ender.doctrine.migration_locations_invalid">マイグレーションソースは無効または未読です。</text>
+  <text key="ender.doctrine.migration_metadata_invalid">移行履歴の設定は無効です。</text>
+</translations>

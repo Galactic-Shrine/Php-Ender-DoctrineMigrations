@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "マイグレーションソースは無効または未読です。",
+  "ender.doctrine.migration_metadata_invalid": "移行履歴の設定は無効です。"
+}

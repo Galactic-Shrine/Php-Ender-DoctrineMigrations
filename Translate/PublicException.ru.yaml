@@ -1,0 +1,2 @@
+ender.doctrine.migration_locations_invalid: "Источники миграции являются недействительными или нечитаемыми."
+ender.doctrine.migration_metadata_invalid: "Конфигурация истории миграции недействительна."

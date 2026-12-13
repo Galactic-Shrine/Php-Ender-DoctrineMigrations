@@ -1,0 +1,4 @@
+{
+  "ender.doctrine.migration_locations_invalid": "Sumber migrasi nyaéta nonvalid atawa nonreadable.",
+  "ender.doctrine.migration_metadata_invalid": "Konfigurasi sejarah migrasi teu sah."
+}

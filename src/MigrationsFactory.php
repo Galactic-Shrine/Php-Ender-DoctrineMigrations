@@ -2,6 +2,7 @@
 declare(strict_types=1);
 namespace GalacticShrine\Ender\DoctrineMigrations;
 
+use GalacticShrine\Translation\Contracts\ExceptionMessages;
 use Doctrine\DBAL\Connection;
 use Doctrine\Migrations\Configuration\Connection\ExistingConnection;
 use Doctrine\Migrations\Configuration\EntityManager\ExistingEntityManager;
@@ -34,13 +35,19 @@ final class MigrationsFactory
     private static function Configuration(array $Directories, string $MetadataTable): ConfigurationArray
     {
         if (preg_match('/\A[A-Za-z_][A-Za-z0-9_]{0,62}\z/', $MetadataTable) !== 1 || $MetadataTable === 'ender_documents') {
-            throw new \InvalidArgumentException('Use a dedicated migration metadata table with a simple SQL identifier.');
+            throw ExceptionMessages::Attach(
+                new \InvalidArgumentException('Use a dedicated migration metadata table with a simple SQL identifier.'),
+                'ender.doctrine.migration_metadata_invalid',
+            );
         }
         $Paths = [];
         foreach ($Directories as $Namespace => $Directory) {
             if (!is_string($Namespace) || preg_match('/\A[A-Za-z_][A-Za-z0-9_]*(?:\\\\[A-Za-z_][A-Za-z0-9_]*)*\z/', $Namespace) !== 1
                 || !is_string($Directory) || !is_dir($Directory) || !is_readable($Directory)) {
-                throw new \InvalidArgumentException('Migrations require valid namespace => readable directory mappings.');
+                throw ExceptionMessages::Attach(
+                    new \InvalidArgumentException('Migrations require valid namespace => readable directory mappings.'),
+                    'ender.doctrine.migration_locations_invalid',
+                );
             }
             $Paths[$Namespace] = realpath($Directory);
         }
