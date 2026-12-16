@@ -1,24 +1,41 @@
-# Ender Doctrine Migrations
+<p align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/EnderFramework.png" width="420" alt="Bannière Ender Framework, lettrage argenté et orbite violette" /></p>
 
-Package optionnel **ender/doctrine-migrations** : ender/doctrine-dbal et Doctrine Migrations ^3.9, version verrouillée 3.9.8. L'ORM n'est requis que pour FromEntityManager et la génération depuis les entités.
+<h1 align="center"><img src="https://raw.githubusercontent.com/Galactic-Shrine/Php-Ender-Workspace/26913ee80e8c9cdedca0c0dc7d0653809427a95e/.github/Images/Favicon.png" width="36" height="36" align="middle" alt="Emblème violet d’Ender Framework" /> Galactic Shrine Ender Doctrine Migrations</h1>
 
-```php
-// Retour de cli-config.php :
-return \GalacticShrine\Ender\DoctrineMigrations\MigrationsFactory::FromConnection(
-    $Connection,
-    ['App\\Migrations' => __DIR__ . '/migrations'],
-);
-// Ou FromEntityManager($EntityManager, $Directories).
-```
+<p align="center"><strong>Nom court</strong> Ender Doctrine Migrations<br />
+<strong>Acronyme</strong> G.S.E.D.M.<br />
+<strong>Langage</strong> PHP 8.4 minimum<br />
+<strong>Ender 1.x</strong> PHP 8.4 et 8.5<br />
+<strong>Dépôt</strong> Php-Ender-DoctrineMigrations<br />
+<strong>Paquet Composer</strong> ender/doctrine-migrations</p>
 
-La factory retourne une DependencyFactory native sans synchronisation ni migration automatique. La table de suivi par défaut est ender_migration_versions, configurable avec un identifiant SQL simple distinct de ender_documents.
+<p align="center"><a href="README.en.md">English</a> | <strong>Français</strong></p>
 
-Les classes applicatives peuvent étendre SchemaMigration : transactionnelles sur SQLite, non transactionnelles sur MySQL dont les DDL valident implicitement. Une erreur MySQL peut donc laisser un schéma partiellement modifié. Le mode all_or_nothing est désactivé.
+<p align="center">
+  <img src="https://img.shields.io/badge/Statut-Alpha-805500?style=flat-square" alt="Statut · Alpha" />
+  <a href="LICENSE.md"><img src="https://img.shields.io/badge/Licence-BSD--3--Clause-21604A?style=flat-square" alt="Licence · BSD-3-Clause" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:START -->
+  <a href="#contributeurs"><img src="https://img.shields.io/badge/all_contributors-1-orange.svg?style=flat-square" alt="All Contributors" /></a>
+  <!-- ALL-CONTRIBUTORS-BADGE:END -->
+</p>
 
-Commandes : migrations:status, migrations:sync-metadata-storage, migrations:diff, migrations:migrate --dry-run et migrations:migrate. Configurer un filtre de tables explicite pour diff sur une base partagée.
+<p align="center">Ender Doctrine Migrations intègre les migrations de schéma versionnées de Doctrine aux applications Ender. Les migrations peuvent fonctionner avec DBAL seul ou avec un gestionnaire d’entités. <a href="GUIDE.md">Guide technique</a>. <strong>Ce projet est en version alpha et n’est pas destiné à la production.</strong></p>
 
-Le dry-run peut initialiser le suivi des versions. Il simule addSql, pas les effets de bord arbitraires du PHP de migration. Les migrations sont du code de confiance. Recréer la factory et le plan entre plusieurs exécutions dans un processus : Doctrine fige les instances exécutées.
+<h2 align="center"><a name="contributeurs"></a>Contributeurs</h2>
 
-Ce package gère les schémas SQL ; ender/storage-migration reste le projet distinct de transfert de documents.
+<!-- ALL-CONTRIBUTORS-LIST:START -->
+<table align="center">
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://github.com/GsKizuna"><img src="https://avatars.githubusercontent.com/u/2974534?v=4&amp;s=80" width="80" alt=""/><br/><strong>GsKizuna</strong></a><br/>
+        <a href="https://github.com/Galactic-Shrine/Php-Ender-DoctrineMigrations/commits?author=GsKizuna" title="Code">💻 Code</a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-[Démo](../Php-Ender-Examples/doctrine/README.md) — [Guide](../Php-Ender-Documentation/DOCTRINE.md).
+<h2 align="center">Licence</h2>
+
+<p align="center"><a href="LICENSE.md">BSD-3-Clause</a> © 2026 ⋞Galactic-Shrine⋟</p>
